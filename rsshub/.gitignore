@@ -1,0 +1,4 @@
+.env
+secrets/.htpasswd
+secrets/tls.crt
+secrets/tls.key

@@ -1,0 +1,68 @@
+services:
+  init-secrets:
+    image: alpine:3.20
+    container_name: rsshub-init-secrets
+    env_file:
+      - .env
+    volumes:
+      - ./scripts/init-secrets.sh:/init-secrets.sh:ro
+      - ./secrets:/secrets
+    entrypoint: ["/bin/sh", "/init-secrets.sh"]
+    restart: "no"
+
+  redis:
+    image: redis:7.2-alpine
+    container_name: rsshub-redis
+    command:
+      - redis-server
+      - /usr/local/etc/redis/redis.conf
+      - --requirepass
+      - ${REDIS_PASSWORD}
+    volumes:
+      - ./redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"${REDIS_PASSWORD}\" ping | grep -q PONG"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  rsshub:
+    image: diygod/rsshub:chromium-bundled
+    container_name: rsshub-app
+    depends_on:
+      redis:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      LISTEN_INADDR_ANY: 1
+      PORT: 1200
+      CACHE_TYPE: redis
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/
+      CACHE_EXPIRE: ${CACHE_EXPIRE}
+      REQUEST_TIMEOUT: ${RSSHUB_REQUEST_TIMEOUT}
+      BILIBILI_DM_IMG_LIST: ${BILIBILI_DM_IMG_LIST}
+      BILIBILI_COOKIE_613668875: ${BILIBILI_COOKIE_613668875}
+    expose:
+      - "1200"
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: rsshub-nginx
+    depends_on:
+      init-secrets:
+        condition: service_completed_successfully
+      rsshub:
+        condition: service_started
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./secrets:/etc/nginx/secrets:ro
+    restart: unless-stopped
+
+volumes:
+  redis-data:

@@ -1,0 +1,631 @@
+=== 2026-02-13T11:27:00Z ===
+EventID: 36cddb0a3793c71906d6d8e468756c3d9a57c51bbd4fd3d097eb44aba364a680
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1FRCyBiE9U
+Title: 邀请博主猜历史人物第七期
+Link: https://www.bilibili.com/video/BV1FRCyBiE9U
+Author: 攻心与汉桑
+PublishedAt: 2025-11-15T12:21:59Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115553662410308&amp;cid=undefined&amp;bvid=BV1FRCyBiE9U" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/f7525d6f1ced82717352638a3fa15c7a20fba34b.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"36cddb0a3793c71906d6d8e468756c3d9a57c51bbd4fd3d097eb44aba364a680","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1FRCyBiE9U","title":"邀请博主猜历史人物第七期","link":"https://www.bilibili.com/video/BV1FRCyBiE9U","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115553662410308\u0026amp;cid=undefined\u0026amp;bvid=BV1FRCyBiE9U\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/f7525d6f1ced82717352638a3fa15c7a20fba34b.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2025-11-15T12:21:59Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115553662410308\u0026amp;cid=undefined\u0026amp;bvid=BV1FRCyBiE9U\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/f7525d6f1ced82717352638a3fa15c7a20fba34b.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1FRCyBiE9U","link":"https://www.bilibili.com/video/BV1FRCyBiE9U","published":"2025-11-15T12:21:59Z","title":"邀请博主猜历史人物第七期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 32819fee9ba7977b1b00777d7fc80ec747936b7031db9cbb09a6cb266ecdd820
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1aLyMBnEsv
+Title: 三国为什么文武区分度不高
+Link: https://www.bilibili.com/video/BV1aLyMBnEsv
+Author: 攻心与汉桑
+PublishedAt: 2025-11-21T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115585908281573&amp;cid=undefined&amp;bvid=BV1aLyMBnEsv" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/cfb27665c5f164db3a151f1f34d32d284dc7be2b.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"32819fee9ba7977b1b00777d7fc80ec747936b7031db9cbb09a6cb266ecdd820","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1aLyMBnEsv","title":"三国为什么文武区分度不高","link":"https://www.bilibili.com/video/BV1aLyMBnEsv","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115585908281573\u0026amp;cid=undefined\u0026amp;bvid=BV1aLyMBnEsv\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/cfb27665c5f164db3a151f1f34d32d284dc7be2b.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-11-21T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115585908281573\u0026amp;cid=undefined\u0026amp;bvid=BV1aLyMBnEsv\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/cfb27665c5f164db3a151f1f34d32d284dc7be2b.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1aLyMBnEsv","link":"https://www.bilibili.com/video/BV1aLyMBnEsv","published":"2025-11-21T10:00:00Z","title":"三国为什么文武区分度不高"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: f3a7c2b318b3367a4858fc5bd05e9ebee893e7d04398a7a87a1bd0bb77716347
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1rUUDBaEAD
+Title: 邀请博主猜历史人物第八期
+Link: https://www.bilibili.com/video/BV1rUUDBaEAD
+Author: 攻心与汉桑
+PublishedAt: 2025-11-25T13:03:11Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115610436506620&amp;cid=undefined&amp;bvid=BV1rUUDBaEAD" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/09eeb198ccbc2f89971d7b309b0bb91aaf03d898.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"f3a7c2b318b3367a4858fc5bd05e9ebee893e7d04398a7a87a1bd0bb77716347","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1rUUDBaEAD","title":"邀请博主猜历史人物第八期","link":"https://www.bilibili.com/video/BV1rUUDBaEAD","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115610436506620\u0026amp;cid=undefined\u0026amp;bvid=BV1rUUDBaEAD\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/09eeb198ccbc2f89971d7b309b0bb91aaf03d898.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-11-25T13:03:11Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115610436506620\u0026amp;cid=undefined\u0026amp;bvid=BV1rUUDBaEAD\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/09eeb198ccbc2f89971d7b309b0bb91aaf03d898.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1rUUDBaEAD","link":"https://www.bilibili.com/video/BV1rUUDBaEAD","published":"2025-11-25T13:03:11Z","title":"邀请博主猜历史人物第八期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 521387b0ae32592daf34102c38c606cca24b3dd5ba5af9b9affe26d1ce78c54a
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1gtUzB7Ef3
+Title: 如何客观评价曹操
+Link: https://www.bilibili.com/video/BV1gtUzB7Ef3
+Author: 攻心与汉桑
+PublishedAt: 2025-11-27T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115620033074030&amp;cid=undefined&amp;bvid=BV1gtUzB7Ef3" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/148e51ecc69a26045479daa4c99ed514d01d3dc8.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"521387b0ae32592daf34102c38c606cca24b3dd5ba5af9b9affe26d1ce78c54a","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1gtUzB7Ef3","title":"如何客观评价曹操","link":"https://www.bilibili.com/video/BV1gtUzB7Ef3","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115620033074030\u0026amp;cid=undefined\u0026amp;bvid=BV1gtUzB7Ef3\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/148e51ecc69a26045479daa4c99ed514d01d3dc8.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2025-11-27T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115620033074030\u0026amp;cid=undefined\u0026amp;bvid=BV1gtUzB7Ef3\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/148e51ecc69a26045479daa4c99ed514d01d3dc8.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1gtUzB7Ef3","link":"https://www.bilibili.com/video/BV1gtUzB7Ef3","published":"2025-11-27T10:00:00Z","title":"如何客观评价曹操"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: e3e7b2d6b9f583ceedc17d34e3085937b6333a5c25b4f5dcc0c9c83de73d4f3d
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1K5SvBeEQZ
+Title: 攻心陪读三国志贾诩传
+Link: https://www.bilibili.com/video/BV1K5SvBeEQZ
+Author: 攻心与汉桑
+PublishedAt: 2025-11-30T12:46:05Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115638689341175&amp;cid=undefined&amp;bvid=BV1K5SvBeEQZ" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/2e55a73193df840a48717bd78a412bbbc6c274aa.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"e3e7b2d6b9f583ceedc17d34e3085937b6333a5c25b4f5dcc0c9c83de73d4f3d","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1K5SvBeEQZ","title":"攻心陪读三国志贾诩传","link":"https://www.bilibili.com/video/BV1K5SvBeEQZ","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115638689341175\u0026amp;cid=undefined\u0026amp;bvid=BV1K5SvBeEQZ\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/2e55a73193df840a48717bd78a412bbbc6c274aa.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-11-30T12:46:05Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115638689341175\u0026amp;cid=undefined\u0026amp;bvid=BV1K5SvBeEQZ\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/2e55a73193df840a48717bd78a412bbbc6c274aa.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1K5SvBeEQZ","link":"https://www.bilibili.com/video/BV1K5SvBeEQZ","published":"2025-11-30T12:46:05Z","title":"攻心陪读三国志贾诩传"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 388eb1695d518e8594445e3d5c3da8cca356630edd6963a27d2ff8cd50615925
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1k828BTEez
+Title: 读三国杀技能名猜三国人物第十五期
+Link: https://www.bilibili.com/video/BV1k828BTEez
+Author: 攻心与汉桑
+PublishedAt: 2025-12-03T19:03:25Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115657161055223&amp;cid=undefined&amp;bvid=BV1k828BTEez" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/1635aa334e10a98d369f2d4fe1d9bdd8df644af3.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"388eb1695d518e8594445e3d5c3da8cca356630edd6963a27d2ff8cd50615925","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1k828BTEez","title":"读三国杀技能名猜三国人物第十五期","link":"https://www.bilibili.com/video/BV1k828BTEez","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115657161055223\u0026amp;cid=undefined\u0026amp;bvid=BV1k828BTEez\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/1635aa334e10a98d369f2d4fe1d9bdd8df644af3.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-03T19:03:25Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115657161055223\u0026amp;cid=undefined\u0026amp;bvid=BV1k828BTEez\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/1635aa334e10a98d369f2d4fe1d9bdd8df644af3.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1k828BTEez","link":"https://www.bilibili.com/video/BV1k828BTEez","published":"2025-12-03T19:03:25Z","title":"读三国杀技能名猜三国人物第十五期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: e22b77348e82ea8b998b5e3631786f3fbd2c8deddde662f7fe5f595f3215994d
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1po2YBjENQ
+Title: 听三国杀语音猜三国人物第五十期
+Link: https://www.bilibili.com/video/BV1po2YBjENQ
+Author: 攻心与汉桑
+PublishedAt: 2025-12-05T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115661070212039&amp;cid=undefined&amp;bvid=BV1po2YBjENQ" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/5b99386122a14ff9dc789e4ef26daf1d2b12f7bb.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"e22b77348e82ea8b998b5e3631786f3fbd2c8deddde662f7fe5f595f3215994d","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1po2YBjENQ","title":"听三国杀语音猜三国人物第五十期","link":"https://www.bilibili.com/video/BV1po2YBjENQ","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115661070212039\u0026amp;cid=undefined\u0026amp;bvid=BV1po2YBjENQ\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/5b99386122a14ff9dc789e4ef26daf1d2b12f7bb.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2025-12-05T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115661070212039\u0026amp;cid=undefined\u0026amp;bvid=BV1po2YBjENQ\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/5b99386122a14ff9dc789e4ef26daf1d2b12f7bb.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1po2YBjENQ","link":"https://www.bilibili.com/video/BV1po2YBjENQ","published":"2025-12-05T10:00:00Z","title":"听三国杀语音猜三国人物第五十期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 58b9f2fbd8b64ab3517db30ddd9cca29066f14a56079a26f0c1ae5f84b7cb252
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1eq2WBMETa
+Title: 邀请博主猜历史人物第九期
+Link: https://www.bilibili.com/video/BV1eq2WBMETa
+Author: 攻心与汉桑
+PublishedAt: 2025-12-06T08:03:33Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115671555905314&amp;cid=undefined&amp;bvid=BV1eq2WBMETa" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/c24fc43675297e4e55f8873051ae0c161107b944.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"58b9f2fbd8b64ab3517db30ddd9cca29066f14a56079a26f0c1ae5f84b7cb252","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1eq2WBMETa","title":"邀请博主猜历史人物第九期","link":"https://www.bilibili.com/video/BV1eq2WBMETa","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115671555905314\u0026amp;cid=undefined\u0026amp;bvid=BV1eq2WBMETa\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/c24fc43675297e4e55f8873051ae0c161107b944.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2025-12-06T08:03:33Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115671555905314\u0026amp;cid=undefined\u0026amp;bvid=BV1eq2WBMETa\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/c24fc43675297e4e55f8873051ae0c161107b944.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1eq2WBMETa","link":"https://www.bilibili.com/video/BV1eq2WBMETa","published":"2025-12-06T08:03:33Z","title":"邀请博主猜历史人物第九期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: d8426ef9290e67fddea91fe9bf16c249a29b91ff2d00b033439dd230aca2d997
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1nP2sBSEnh
+Title: 曹操为什么必须选择曹丕放弃曹植
+Link: https://www.bilibili.com/video/BV1nP2sBSEnh
+Author: 攻心与汉桑
+PublishedAt: 2025-12-07T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115671455240493&amp;cid=undefined&amp;bvid=BV1nP2sBSEnh" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/6dbb8e3e66cf03990f59b559840a37572dc491f8.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"d8426ef9290e67fddea91fe9bf16c249a29b91ff2d00b033439dd230aca2d997","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1nP2sBSEnh","title":"曹操为什么必须选择曹丕放弃曹植","link":"https://www.bilibili.com/video/BV1nP2sBSEnh","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115671455240493\u0026amp;cid=undefined\u0026amp;bvid=BV1nP2sBSEnh\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/6dbb8e3e66cf03990f59b559840a37572dc491f8.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2025-12-07T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115671455240493\u0026amp;cid=undefined\u0026amp;bvid=BV1nP2sBSEnh\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/6dbb8e3e66cf03990f59b559840a37572dc491f8.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1nP2sBSEnh","link":"https://www.bilibili.com/video/BV1nP2sBSEnh","published":"2025-12-07T10:00:00Z","title":"曹操为什么必须选择曹丕放弃曹植"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 0a85e92de04c02f808c0b89320d37f640fb870e5e91a68e5b0a0328ba15d992e
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1Xa2kBWEKM
+Title: 邀请博主猜历史人物第十期
+Link: https://www.bilibili.com/video/BV1Xa2kBWEKM
+Author: 攻心与汉桑
+PublishedAt: 2025-12-08T12:30:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115683350288547&amp;cid=undefined&amp;bvid=BV1Xa2kBWEKM" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/547bdc1391a76a106fdaa03c8fd97d9fb04ae83a.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"0a85e92de04c02f808c0b89320d37f640fb870e5e91a68e5b0a0328ba15d992e","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1Xa2kBWEKM","title":"邀请博主猜历史人物第十期","link":"https://www.bilibili.com/video/BV1Xa2kBWEKM","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115683350288547\u0026amp;cid=undefined\u0026amp;bvid=BV1Xa2kBWEKM\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/547bdc1391a76a106fdaa03c8fd97d9fb04ae83a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-08T12:30:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115683350288547\u0026amp;cid=undefined\u0026amp;bvid=BV1Xa2kBWEKM\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/547bdc1391a76a106fdaa03c8fd97d9fb04ae83a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1Xa2kBWEKM","link":"https://www.bilibili.com/video/BV1Xa2kBWEKM","published":"2025-12-08T12:30:00Z","title":"邀请博主猜历史人物第十期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 19d98334ef52c95e5f61280f64abecad4786f2ddfb33a74a0d1f2fb2d90a4d30
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1j1mSBQE2W
+Title: 盘点曹刘孙五大败绩
+Link: https://www.bilibili.com/video/BV1j1mSBQE2W
+Author: 攻心与汉桑
+PublishedAt: 2025-12-14T04:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115709522745282&amp;cid=undefined&amp;bvid=BV1j1mSBQE2W" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/6d7682ec58351950ffd38b4380e7264111bb157e.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"19d98334ef52c95e5f61280f64abecad4786f2ddfb33a74a0d1f2fb2d90a4d30","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1j1mSBQE2W","title":"盘点曹刘孙五大败绩","link":"https://www.bilibili.com/video/BV1j1mSBQE2W","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115709522745282\u0026amp;cid=undefined\u0026amp;bvid=BV1j1mSBQE2W\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/6d7682ec58351950ffd38b4380e7264111bb157e.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-14T04:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115709522745282\u0026amp;cid=undefined\u0026amp;bvid=BV1j1mSBQE2W\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/6d7682ec58351950ffd38b4380e7264111bb157e.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1j1mSBQE2W","link":"https://www.bilibili.com/video/BV1j1mSBQE2W","published":"2025-12-14T04:00:00Z","title":"盘点曹刘孙五大败绩"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 8b9cf753fabd4069b0cb6b645666deb766baae72066277cd3c2092e3c7d59d5d
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV12CqDB1E1y
+Title: 听三国杀语音猜三国人物第五十一期
+Link: https://www.bilibili.com/video/BV12CqDB1E1y
+Author: 攻心与汉桑
+PublishedAt: 2025-12-18T17:35:24Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115741751776460&amp;cid=undefined&amp;bvid=BV12CqDB1E1y" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/0a8aaf07ae4bad586688911244443870406cbacf.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"8b9cf753fabd4069b0cb6b645666deb766baae72066277cd3c2092e3c7d59d5d","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV12CqDB1E1y","title":"听三国杀语音猜三国人物第五十一期","link":"https://www.bilibili.com/video/BV12CqDB1E1y","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115741751776460\u0026amp;cid=undefined\u0026amp;bvid=BV12CqDB1E1y\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/0a8aaf07ae4bad586688911244443870406cbacf.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-18T17:35:24Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115741751776460\u0026amp;cid=undefined\u0026amp;bvid=BV12CqDB1E1y\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/0a8aaf07ae4bad586688911244443870406cbacf.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV12CqDB1E1y","link":"https://www.bilibili.com/video/BV12CqDB1E1y","published":"2025-12-18T17:35:24Z","title":"听三国杀语音猜三国人物第五十一期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 04c826402e9c889a3315c7c413c9c62b663652eab2627b71a2799db593d34a9a
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1V1qmBmEBd
+Title: 三国有后宫干政吗
+Link: https://www.bilibili.com/video/BV1V1qmBmEBd
+Author: 攻心与汉桑
+PublishedAt: 2025-12-21T09:35:19Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115756582835015&amp;cid=undefined&amp;bvid=BV1V1qmBmEBd" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/a12dbbb1d043336e63db2d283712170852b12fc4.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"04c826402e9c889a3315c7c413c9c62b663652eab2627b71a2799db593d34a9a","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1V1qmBmEBd","title":"三国有后宫干政吗","link":"https://www.bilibili.com/video/BV1V1qmBmEBd","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115756582835015\u0026amp;cid=undefined\u0026amp;bvid=BV1V1qmBmEBd\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/a12dbbb1d043336e63db2d283712170852b12fc4.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2025-12-21T09:35:19Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115756582835015\u0026amp;cid=undefined\u0026amp;bvid=BV1V1qmBmEBd\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/a12dbbb1d043336e63db2d283712170852b12fc4.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1V1qmBmEBd","link":"https://www.bilibili.com/video/BV1V1qmBmEBd","published":"2025-12-21T09:35:19Z","title":"三国有后宫干政吗"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 7f35a5a2931088ccacdb3c6ffd50f4462cf9776c1b3ad9c5aa5222ee7577ec85
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1wSBCBpEtX
+Title: 盘点三国名与字的对应关系第一期（吕布郭嘉法正）
+Link: https://www.bilibili.com/video/BV1wSBCBpEtX
+Author: 攻心与汉桑
+PublishedAt: 2025-12-27T14:28:12Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115791965983186&amp;cid=undefined&amp;bvid=BV1wSBCBpEtX" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/f6082cb7e65129a737a52d7b0ce3d140197938b9.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"7f35a5a2931088ccacdb3c6ffd50f4462cf9776c1b3ad9c5aa5222ee7577ec85","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1wSBCBpEtX","title":"盘点三国名与字的对应关系第一期（吕布郭嘉法正）","link":"https://www.bilibili.com/video/BV1wSBCBpEtX","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115791965983186\u0026amp;cid=undefined\u0026amp;bvid=BV1wSBCBpEtX\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/f6082cb7e65129a737a52d7b0ce3d140197938b9.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-27T14:28:12Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115791965983186\u0026amp;cid=undefined\u0026amp;bvid=BV1wSBCBpEtX\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/f6082cb7e65129a737a52d7b0ce3d140197938b9.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1wSBCBpEtX","link":"https://www.bilibili.com/video/BV1wSBCBpEtX","published":"2025-12-27T14:28:12Z","title":"盘点三国名与字的对应关系第一期（吕布郭嘉法正）"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: d4f51313bbf6a40d5597b8b30a80b062002f4b0386354802523eb82a0671d7ba
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1E5BCBjEBh
+Title: 盘点三国名与字的对应关系第二期（孙策四兄弟&刘禅三兄弟）
+Link: https://www.bilibili.com/video/BV1E5BCBjEBh
+Author: 攻心与汉桑
+PublishedAt: 2025-12-27T14:56:44Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115792083424435&amp;cid=undefined&amp;bvid=BV1E5BCBjEBh" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/8743fbbac3c774efc15548e5616844f0f3e634d8.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"d4f51313bbf6a40d5597b8b30a80b062002f4b0386354802523eb82a0671d7ba","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1E5BCBjEBh","title":"盘点三国名与字的对应关系第二期（孙策四兄弟\u0026刘禅三兄弟）","link":"https://www.bilibili.com/video/BV1E5BCBjEBh","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115792083424435\u0026amp;cid=undefined\u0026amp;bvid=BV1E5BCBjEBh\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/8743fbbac3c774efc15548e5616844f0f3e634d8.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-27T14:56:44Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115792083424435\u0026amp;cid=undefined\u0026amp;bvid=BV1E5BCBjEBh\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/8743fbbac3c774efc15548e5616844f0f3e634d8.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1E5BCBjEBh","link":"https://www.bilibili.com/video/BV1E5BCBjEBh","published":"2025-12-27T14:56:44Z","title":"盘点三国名与字的对应关系第二期（孙策四兄弟\u0026刘禅三兄弟）"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 1b593c41e1ff49d1f851dd2b4ed5e53f725a085f20945d49f325c91117eca75f
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1a7vrBREv9
+Title: 假如曹操可以全力进攻汉中会怎么样
+Link: https://www.bilibili.com/video/BV1a7vrBREv9
+Author: 攻心与汉桑
+PublishedAt: 2025-12-28T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115795824746311&amp;cid=undefined&amp;bvid=BV1a7vrBREv9" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/74f635d635589d35d3f6378848d2b44d80c430cf.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"1b593c41e1ff49d1f851dd2b4ed5e53f725a085f20945d49f325c91117eca75f","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1a7vrBREv9","title":"假如曹操可以全力进攻汉中会怎么样","link":"https://www.bilibili.com/video/BV1a7vrBREv9","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115795824746311\u0026amp;cid=undefined\u0026amp;bvid=BV1a7vrBREv9\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/74f635d635589d35d3f6378848d2b44d80c430cf.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-28T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115795824746311\u0026amp;cid=undefined\u0026amp;bvid=BV1a7vrBREv9\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/74f635d635589d35d3f6378848d2b44d80c430cf.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1a7vrBREv9","link":"https://www.bilibili.com/video/BV1a7vrBREv9","published":"2025-12-28T10:00:00Z","title":"假如曹操可以全力进攻汉中会怎么样"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 1aa310e4528d6e07dcc901c232e0d50a06922cfd4b0426e14ea5221b7efeb872
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1pTiMB7ETu
+Title: 攻心陪读三国志武帝纪（3）
+Link: https://www.bilibili.com/video/BV1pTiMB7ETu
+Author: 攻心与汉桑
+PublishedAt: 2025-12-31T12:30:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115813306668500&amp;cid=undefined&amp;bvid=BV1pTiMB7ETu" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/49ebac657eebd224568bab66f84e601f59275782.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"1aa310e4528d6e07dcc901c232e0d50a06922cfd4b0426e14ea5221b7efeb872","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1pTiMB7ETu","title":"攻心陪读三国志武帝纪（3）","link":"https://www.bilibili.com/video/BV1pTiMB7ETu","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115813306668500\u0026amp;cid=undefined\u0026amp;bvid=BV1pTiMB7ETu\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/49ebac657eebd224568bab66f84e601f59275782.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2025-12-31T12:30:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115813306668500\u0026amp;cid=undefined\u0026amp;bvid=BV1pTiMB7ETu\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/49ebac657eebd224568bab66f84e601f59275782.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1pTiMB7ETu","link":"https://www.bilibili.com/video/BV1pTiMB7ETu","published":"2025-12-31T12:30:00Z","title":"攻心陪读三国志武帝纪（3）"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 77246ea38e84feb18d14811474758f90a5dde1b40ec5480fc8f14fb5c7f2276f
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1zXveBmEA4
+Title: 邀请博主猜历史人物第十二期丨败者惩罚篇（崂山水）
+Link: https://www.bilibili.com/video/BV1zXveBmEA4
+Author: 攻心与汉桑
+PublishedAt: 2026-01-03T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115808894196475&amp;cid=undefined&amp;bvid=BV1zXveBmEA4" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/f6a860808508f07c75dd90accb2644d9288da103.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"77246ea38e84feb18d14811474758f90a5dde1b40ec5480fc8f14fb5c7f2276f","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1zXveBmEA4","title":"邀请博主猜历史人物第十二期丨败者惩罚篇（崂山水）","link":"https://www.bilibili.com/video/BV1zXveBmEA4","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115808894196475\u0026amp;cid=undefined\u0026amp;bvid=BV1zXveBmEA4\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/f6a860808508f07c75dd90accb2644d9288da103.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2026-01-03T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115808894196475\u0026amp;cid=undefined\u0026amp;bvid=BV1zXveBmEA4\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/f6a860808508f07c75dd90accb2644d9288da103.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1zXveBmEA4","link":"https://www.bilibili.com/video/BV1zXveBmEA4","published":"2026-01-03T10:00:00Z","title":"邀请博主猜历史人物第十二期丨败者惩罚篇（崂山水）"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 966e2a7be1d1890fc6bc70d4222f1f29769520223aef2f6e60c52fb6faf57bee
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV18giDBLEPJ
+Title: 孙权打不下合肥很丢人吗
+Link: https://www.bilibili.com/video/BV18giDBLEPJ
+Author: 攻心与汉桑
+PublishedAt: 2026-01-09T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115857430745404&amp;cid=undefined&amp;bvid=BV18giDBLEPJ" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/e3392190bde4677d42513cc58a4e0407bf3a0cb1.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"966e2a7be1d1890fc6bc70d4222f1f29769520223aef2f6e60c52fb6faf57bee","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV18giDBLEPJ","title":"孙权打不下合肥很丢人吗","link":"https://www.bilibili.com/video/BV18giDBLEPJ","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115857430745404\u0026amp;cid=undefined\u0026amp;bvid=BV18giDBLEPJ\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/e3392190bde4677d42513cc58a4e0407bf3a0cb1.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2026-01-09T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115857430745404\u0026amp;cid=undefined\u0026amp;bvid=BV18giDBLEPJ\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/e3392190bde4677d42513cc58a4e0407bf3a0cb1.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV18giDBLEPJ","link":"https://www.bilibili.com/video/BV18giDBLEPJ","published":"2026-01-09T10:00:00Z","title":"孙权打不下合肥很丢人吗"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: a803c6fb2d095b2254ab8bfda83e3da7c138d5e4add79d39e0346ccc1ab27f1b
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1CgraBcEbX
+Title: 读三国杀技能名猜三国人物第十六期
+Link: https://www.bilibili.com/video/BV1CgraBcEbX
+Author: 攻心与汉桑
+PublishedAt: 2026-01-12T06:50:13Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115880767854272&amp;cid=undefined&amp;bvid=BV1CgraBcEbX" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/a0897478cb2528dbdd66201ec3bdd7449e83fc9a.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"a803c6fb2d095b2254ab8bfda83e3da7c138d5e4add79d39e0346ccc1ab27f1b","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1CgraBcEbX","title":"读三国杀技能名猜三国人物第十六期","link":"https://www.bilibili.com/video/BV1CgraBcEbX","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115880767854272\u0026amp;cid=undefined\u0026amp;bvid=BV1CgraBcEbX\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/a0897478cb2528dbdd66201ec3bdd7449e83fc9a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2026-01-12T06:50:13Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115880767854272\u0026amp;cid=undefined\u0026amp;bvid=BV1CgraBcEbX\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/a0897478cb2528dbdd66201ec3bdd7449e83fc9a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1CgraBcEbX","link":"https://www.bilibili.com/video/BV1CgraBcEbX","published":"2026-01-12T06:50:13Z","title":"读三国杀技能名猜三国人物第十六期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: bcfb946f5ef31944bbbb6ff4b088fc8780b5f8eb87b79a6aafbedcf420bc71ef
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1AnrSB7Edn
+Title: 邀请博主猜历史人物第十三期
+Link: https://www.bilibili.com/video/BV1AnrSB7Edn
+Author: 攻心与汉桑
+PublishedAt: 2026-01-17T12:03:02Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115910295689471&amp;cid=undefined&amp;bvid=BV1AnrSB7Edn" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/70f01950e65fa036f53e04c286fbfebdd60854ad.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"bcfb946f5ef31944bbbb6ff4b088fc8780b5f8eb87b79a6aafbedcf420bc71ef","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1AnrSB7Edn","title":"邀请博主猜历史人物第十三期","link":"https://www.bilibili.com/video/BV1AnrSB7Edn","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115910295689471\u0026amp;cid=undefined\u0026amp;bvid=BV1AnrSB7Edn\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/70f01950e65fa036f53e04c286fbfebdd60854ad.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2026-01-17T12:03:02Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115910295689471\u0026amp;cid=undefined\u0026amp;bvid=BV1AnrSB7Edn\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/70f01950e65fa036f53e04c286fbfebdd60854ad.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1AnrSB7Edn","link":"https://www.bilibili.com/video/BV1AnrSB7Edn","published":"2026-01-17T12:03:02Z","title":"邀请博主猜历史人物第十三期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 907f50c3be15616204c8be9054a4c0cb3c6ec8ad4ed3b720b031c90fb2060d65
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1qMzFBsE3M
+Title: 孙权为什么不让陆逊北伐？
+Link: https://www.bilibili.com/video/BV1qMzFBsE3M
+Author: 攻心与汉桑
+PublishedAt: 2026-01-22T11:04:38Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115938347194125&amp;cid=undefined&amp;bvid=BV1qMzFBsE3M" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/15dbbd0b203de121ed68b17cdc4134d1e4e4b4b4.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"907f50c3be15616204c8be9054a4c0cb3c6ec8ad4ed3b720b031c90fb2060d65","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1qMzFBsE3M","title":"孙权为什么不让陆逊北伐？","link":"https://www.bilibili.com/video/BV1qMzFBsE3M","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115938347194125\u0026amp;cid=undefined\u0026amp;bvid=BV1qMzFBsE3M\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/15dbbd0b203de121ed68b17cdc4134d1e4e4b4b4.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2026-01-22T11:04:38Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115938347194125\u0026amp;cid=undefined\u0026amp;bvid=BV1qMzFBsE3M\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/15dbbd0b203de121ed68b17cdc4134d1e4e4b4b4.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1qMzFBsE3M","link":"https://www.bilibili.com/video/BV1qMzFBsE3M","published":"2026-01-22T11:04:38Z","title":"孙权为什么不让陆逊北伐？"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 627e609d8e8e877b80438715d1ec257e75d13050410099b60eaebac11bc95894
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1y66YBvEUf
+Title: 特别篇丨历史即兴小剧场之曹刘孙争霸
+Link: https://www.bilibili.com/video/BV1y66YBvEUf
+Author: 攻心与汉桑
+PublishedAt: 2026-01-30T10:20:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115982337054768&amp;cid=undefined&amp;bvid=BV1y66YBvEUf" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/c45787cff4fd52c87149d79a7732fd9565aa1019.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"627e609d8e8e877b80438715d1ec257e75d13050410099b60eaebac11bc95894","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1y66YBvEUf","title":"特别篇丨历史即兴小剧场之曹刘孙争霸","link":"https://www.bilibili.com/video/BV1y66YBvEUf","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115982337054768\u0026amp;cid=undefined\u0026amp;bvid=BV1y66YBvEUf\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/c45787cff4fd52c87149d79a7732fd9565aa1019.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2026-01-30T10:20:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115982337054768\u0026amp;cid=undefined\u0026amp;bvid=BV1y66YBvEUf\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/c45787cff4fd52c87149d79a7732fd9565aa1019.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1y66YBvEUf","link":"https://www.bilibili.com/video/BV1y66YBvEUf","published":"2026-01-30T10:20:00Z","title":"特别篇丨历史即兴小剧场之曹刘孙争霸"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: e27b17d34a069182a690105cdf6e670a61f85078467f60bc15c6bd1db75374a7
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1hj6BB4ESh
+Title: 攻心陪读三国志程昱传
+Link: https://www.bilibili.com/video/BV1hj6BB4ESh
+Author: 攻心与汉桑
+PublishedAt: 2026-01-30T10:42:19Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115983612122237&amp;cid=undefined&amp;bvid=BV1hj6BB4ESh" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/54083cc9caeb93716e4021c30199117bbe461690.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"e27b17d34a069182a690105cdf6e670a61f85078467f60bc15c6bd1db75374a7","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1hj6BB4ESh","title":"攻心陪读三国志程昱传","link":"https://www.bilibili.com/video/BV1hj6BB4ESh","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115983612122237\u0026amp;cid=undefined\u0026amp;bvid=BV1hj6BB4ESh\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/54083cc9caeb93716e4021c30199117bbe461690.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2026-01-30T10:42:19Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=115983612122237\u0026amp;cid=undefined\u0026amp;bvid=BV1hj6BB4ESh\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/54083cc9caeb93716e4021c30199117bbe461690.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1hj6BB4ESh","link":"https://www.bilibili.com/video/BV1hj6BB4ESh","published":"2026-01-30T10:42:19Z","title":"攻心陪读三国志程昱传"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 125c2e20ab3d1ce4045249b1a164acf74bba2200b7147817a924bf1a4fadce26
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1igfdBFEg5
+Title: 诸侯讨董最终为什么失败
+Link: https://www.bilibili.com/video/BV1igfdBFEg5
+Author: 攻心与汉桑
+PublishedAt: 2026-02-04T10:05:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116010992539525&amp;cid=undefined&amp;bvid=BV1igfdBFEg5" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/3e06af10b0762fe4a517d2fa0fc9e72b90f9fc68.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"125c2e20ab3d1ce4045249b1a164acf74bba2200b7147817a924bf1a4fadce26","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1igfdBFEg5","title":"诸侯讨董最终为什么失败","link":"https://www.bilibili.com/video/BV1igfdBFEg5","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116010992539525\u0026amp;cid=undefined\u0026amp;bvid=BV1igfdBFEg5\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/3e06af10b0762fe4a517d2fa0fc9e72b90f9fc68.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2026-02-04T10:05:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116010992539525\u0026amp;cid=undefined\u0026amp;bvid=BV1igfdBFEg5\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/3e06af10b0762fe4a517d2fa0fc9e72b90f9fc68.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1igfdBFEg5","link":"https://www.bilibili.com/video/BV1igfdBFEg5","published":"2026-02-04T10:05:00Z","title":"诸侯讨董最终为什么失败"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 41065d51eaaa746ebaac9735464fcd9eff23089006d8ea7d386b92bd19170de8
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1fCFzzxEhV
+Title: 听三国杀语音猜三国人物第五十二期
+Link: https://www.bilibili.com/video/BV1fCFzzxEhV
+Author: 攻心与汉桑
+PublishedAt: 2026-02-07T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116021377634814&amp;cid=undefined&amp;bvid=BV1fCFzzxEhV" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i1.hdslb.com/bfs/archive/9530527a8704e78263d179387d6e6066c8f8b32d.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"41065d51eaaa746ebaac9735464fcd9eff23089006d8ea7d386b92bd19170de8","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1fCFzzxEhV","title":"听三国杀语音猜三国人物第五十二期","link":"https://www.bilibili.com/video/BV1fCFzzxEhV","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116021377634814\u0026amp;cid=undefined\u0026amp;bvid=BV1fCFzzxEhV\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/9530527a8704e78263d179387d6e6066c8f8b32d.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2026-02-07T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116021377634814\u0026amp;cid=undefined\u0026amp;bvid=BV1fCFzzxEhV\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i1.hdslb.com/bfs/archive/9530527a8704e78263d179387d6e6066c8f8b32d.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1fCFzzxEhV","link":"https://www.bilibili.com/video/BV1fCFzzxEhV","published":"2026-02-07T10:00:00Z","title":"听三国杀语音猜三国人物第五十二期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: c94f768a919b76f018ee040a534c26a09946a49825722bebe1a47184e6d1ecbf
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1UpFtz3EXX
+Title: 邀请博主猜历史人物第十四期
+Link: https://www.bilibili.com/video/BV1UpFtz3EXX
+Author: 攻心与汉桑
+PublishedAt: 2026-02-08T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116030974267790&amp;cid=undefined&amp;bvid=BV1UpFtz3EXX" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/f1484343c464695bf42bf57f52964ae78efc1381.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"c94f768a919b76f018ee040a534c26a09946a49825722bebe1a47184e6d1ecbf","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1UpFtz3EXX","title":"邀请博主猜历史人物第十四期","link":"https://www.bilibili.com/video/BV1UpFtz3EXX","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116030974267790\u0026amp;cid=undefined\u0026amp;bvid=BV1UpFtz3EXX\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/f1484343c464695bf42bf57f52964ae78efc1381.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2026-02-08T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116030974267790\u0026amp;cid=undefined\u0026amp;bvid=BV1UpFtz3EXX\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/f1484343c464695bf42bf57f52964ae78efc1381.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1UpFtz3EXX","link":"https://www.bilibili.com/video/BV1UpFtz3EXX","published":"2026-02-08T10:00:00Z","title":"邀请博主猜历史人物第十四期"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: dd2a4d018db4869d8ff9780f890972e82244a3fc3d87ac5ecf229c2cea222613
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1JAFrzaELG
+Title: 看我的勇者像素小人猜三国人物
+Link: https://www.bilibili.com/video/BV1JAFrzaELG
+Author: 攻心与汉桑
+PublishedAt: 2026-02-09T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116022652706301&amp;cid=undefined&amp;bvid=BV1JAFrzaELG" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/be366d27cea3308a78139ab5a82f140a635a432a.jpg" referrerpolicy="no-referrer"><br>-
+
+Raw Payload:
+{"event_id":"dd2a4d018db4869d8ff9780f890972e82244a3fc3d87ac5ecf229c2cea222613","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1JAFrzaELG","title":"看我的勇者像素小人猜三国人物","link":"https://www.bilibili.com/video/BV1JAFrzaELG","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116022652706301\u0026amp;cid=undefined\u0026amp;bvid=BV1JAFrzaELG\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/be366d27cea3308a78139ab5a82f140a635a432a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","published_at":"2026-02-09T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116022652706301\u0026amp;cid=undefined\u0026amp;bvid=BV1JAFrzaELG\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/be366d27cea3308a78139ab5a82f140a635a432a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e-","guid":"https://www.bilibili.com/video/BV1JAFrzaELG","link":"https://www.bilibili.com/video/BV1JAFrzaELG","published":"2026-02-09T10:00:00Z","title":"看我的勇者像素小人猜三国人物"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 6880ebf3573b13c129f23a4931fa51328a69a0eb85702b16b5e7f548c878de73
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1HTF1zLEjN
+Title: 汉末孤勇者荀彧——忠孝义如何三全？
+Link: https://www.bilibili.com/video/BV1HTF1zLEjN
+Author: 攻心与汉桑
+PublishedAt: 2026-02-11T10:00:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116041527074618&amp;cid=undefined&amp;bvid=BV1HTF1zLEjN" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i2.hdslb.com/bfs/archive/addd51f59f42ec407c0a137f21df21453a3eaa0d.jpg" referrerpolicy="no-referrer"><br>
+
+Raw Payload:
+{"event_id":"6880ebf3573b13c129f23a4931fa51328a69a0eb85702b16b5e7f548c878de73","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1HTF1zLEjN","title":"汉末孤勇者荀彧——忠孝义如何三全？","link":"https://www.bilibili.com/video/BV1HTF1zLEjN","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116041527074618\u0026amp;cid=undefined\u0026amp;bvid=BV1HTF1zLEjN\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/addd51f59f42ec407c0a137f21df21453a3eaa0d.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","published_at":"2026-02-11T10:00:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116041527074618\u0026amp;cid=undefined\u0026amp;bvid=BV1HTF1zLEjN\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i2.hdslb.com/bfs/archive/addd51f59f42ec407c0a137f21df21453a3eaa0d.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e","guid":"https://www.bilibili.com/video/BV1HTF1zLEjN","link":"https://www.bilibili.com/video/BV1HTF1zLEjN","published":"2026-02-11T10:00:00Z","title":"汉末孤勇者荀彧——忠孝义如何三全？"}}
+
+=== 2026-02-13T11:27:00Z ===
+EventID: 1682cc4ea7f09b430a6dc0cff6ba7a2445cf06bb4e7bfdf3b8d1affd7ba4b575
+EventType: rss.item.created
+FeedID: bilibili_613668875
+FeedTitle: 攻心与汉桑 的 bilibili 空间
+FeedURL: https://admin:admin_password@localhost/bilibili/user/video/613668875
+ItemID: https://www.bilibili.com/video/BV1tSc5zuEgC
+Title: 【三国杀X天水文旅】神姜维寻迹纪录片上线！
+Link: https://www.bilibili.com/video/BV1tSc5zuEgC
+Author: 攻心与汉桑
+PublishedAt: 2026-02-13T06:10:00Z
+UpdatedAt: 
+FetchedAt: 2026-02-13T11:27:00Z
+Categories: 
+
+RSS Content:
+<iframe width="640" height="360" src="https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116061340964217&amp;cid=undefined&amp;bvid=BV1tSc5zuEgC" frameborder="0" allowfullscreen="" referrerpolicy="no-referrer"></iframe><br><img src="https://i0.hdslb.com/bfs/archive/76bd2782093673d3c6bed79fd89173bda1bc6b3a.jpg" referrerpolicy="no-referrer"><br>《三国杀和ta的朋友们》系列文旅栏目第一期上线！这次我们来到了甘肃天水，共同探寻神姜维的赤义足迹。
+衷心感谢天水文旅、伏羲庙，天水博物馆，姜维纪念馆、天水市三国文化研究学者牛勃、天水雕漆制作技艺市级传承人、姜维第62代孙姜建刚等提供的帮助与支持。
+
+Raw Payload:
+{"event_id":"1682cc4ea7f09b430a6dc0cff6ba7a2445cf06bb4e7bfdf3b8d1affd7ba4b575","event_type":"rss.item.created","source":{"feed_id":"bilibili_613668875","feed_url":"https://admin:admin_password@localhost/bilibili/user/video/613668875","feed_title":"攻心与汉桑 的 bilibili 空间"},"item":{"id":"https://www.bilibili.com/video/BV1tSc5zuEgC","title":"【三国杀X天水文旅】神姜维寻迹纪录片上线！","link":"https://www.bilibili.com/video/BV1tSc5zuEgC","author":"攻心与汉桑","summary":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116061340964217\u0026amp;cid=undefined\u0026amp;bvid=BV1tSc5zuEgC\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/76bd2782093673d3c6bed79fd89173bda1bc6b3a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e《三国杀和ta的朋友们》系列文旅栏目第一期上线！这次我们来到了甘肃天水，共同探寻神姜维的赤义足迹。\n衷心感谢天水文旅、伏羲庙，天水博物馆，姜维纪念馆、天水市三国文化研究学者牛勃、天水雕漆制作技艺市级传承人、姜维第62代孙姜建刚等提供的帮助与支持。","published_at":"2026-02-13T06:10:00Z"},"fetched_at":"2026-02-13T11:27:00Z","raw":{"description":"\u003ciframe width=\"640\" height=\"360\" src=\"https://www.bilibili.com/blackboard/html5mobileplayer.html?aid=116061340964217\u0026amp;cid=undefined\u0026amp;bvid=BV1tSc5zuEgC\" frameborder=\"0\" allowfullscreen=\"\" referrerpolicy=\"no-referrer\"\u003e\u003c/iframe\u003e\u003cbr\u003e\u003cimg src=\"https://i0.hdslb.com/bfs/archive/76bd2782093673d3c6bed79fd89173bda1bc6b3a.jpg\" referrerpolicy=\"no-referrer\"\u003e\u003cbr\u003e《三国杀和ta的朋友们》系列文旅栏目第一期上线！这次我们来到了甘肃天水，共同探寻神姜维的赤义足迹。\n衷心感谢天水文旅、伏羲庙，天水博物馆，姜维纪念馆、天水市三国文化研究学者牛勃、天水雕漆制作技艺市级传承人、姜维第62代孙姜建刚等提供的帮助与支持。","guid":"https://www.bilibili.com/video/BV1tSc5zuEgC","link":"https://www.bilibili.com/video/BV1tSc5zuEgC","published":"2026-02-13T06:10:00Z","title":"【三国杀X天水文旅】神姜维寻迹纪录片上线！"}}
+

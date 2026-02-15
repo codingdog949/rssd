@@ -1,0 +1,22 @@
+global:
+  default_interval_seconds: 60
+  http_timeout_seconds: 20
+  max_concurrency: 2
+  max_feed_bytes: 10485760
+  user_agent: rssd-verify/1.0
+  health_addr: :8080
+
+webhook:
+  url: http://host.docker.internal:18081/webhook
+  bearer_token: ${RSSD_WEBHOOK_TOKEN}
+  timeout_seconds: 10
+  include_raw: true
+  allow_insecure_http: true
+
+feeds:
+  - id: hn_frontpage
+    url: https://hnrss.org/frontpage
+    enabled: true
+    min_interval_seconds: 15
+    max_interval_seconds: 600
+    force_interval_seconds: 30
